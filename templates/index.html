@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>M. Mohith Kumar | Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: #e2e8f0;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+header h2 {
+    color: #38bdf8;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #cbd5f5;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+    padding: 80px 60px;
+}
+
+.hero h1 {
+    font-size: 44px;
+}
+
+.hero span {
+    color: #38bdf8;
+    text-shadow: 0 0 10px #38bdf8;
+}
+
+.hero h3 {
+    margin-top: 10px;
+    color: #22d3ee;
+}
+
+.hero p {
+    margin-top: 15px;
+    max-width: 600px;
+    line-height: 1.7;
+    color: #94a3b8;
+}
+
+/* BUTTONS */
+.buttons {
+    margin-top: 25px;
+}
+
+.btn {
+    padding: 10px 18px;
+    border-radius: 25px;
+    border: none;
+    margin-right: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.primary {
+    background: linear-gradient(90deg, #38bdf8, #22d3ee);
+    color: black;
+}
+
+.primary:hover {
+    transform: scale(1.05);
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid #38bdf8;
+    color: #38bdf8;
+}
+
+.secondary:hover {
+    background: #38bdf8;
+    color: black;
+}
+
+/* SECTION */
+.section {
+    padding: 60px;
+}
+
+.section h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 15px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(56,189,248,0.2);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(255,255,255,0.05);
+    font-size: 14px;
+    color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Mohith</h2>
+    <nav>
+        <a href="#">About</a>
+        <a href="#">Skills</a>
+        <a href="#">Projects</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Hi, I'm <span>M. Mohith Kumar</span></h1>
+    <h3>Cloud & DevOps Engineer</h3>
+
+    <p>
+        Passionate B.Tech student specializing in Cloud Computing and DevOps.
+        I design and deploy scalable applications using AWS, Docker, and modern backend technologies.
+        Focused on automation, performance, and real-world impact.
+    </p>
+
+    <div class="buttons">
+        <button class="btn primary">View Projects</button>
+        <button class="btn secondary">GitHub</button>
+        <button class="btn secondary">LinkedIn</button>
+        <button class="btn secondary">Resume</button>
+    </div>
+</section>
+
+<section class="section">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I am a DevOps-focused engineering student who loves building efficient systems.
+            Experienced in AWS deployments, CI/CD pipelines, containerization with Docker,
+            and backend development using Python & Flask.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Skills</h2>
+    <div class="card">
+        AWS • Python • Flask • Docker • Git • GitHub • Nginx • Linux • CI/CD • Automation
+    </div>
+</section>
+
+<section class="section">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>AWS Cloud Deployment</h3>
+        <p>Deployed scalable Flask application using Gunicorn & Nginx on AWS EC2.</p>
+    </div>
+
+    <div class="card">
+        <h3>Task Manager Application</h3>
+        <p>Full-stack project with version control, user authentication, and task tracking.</p>
+    </div>
+
+</section>
+
+<section class="section">
+    <h2>Contact</h2>
+    <div class="card">
+        <p><strong>Email:</strong> mohithkumar@email.com</p>
+        <p><strong>Phone:</strong> +91-9014247180</p>
+        <p><strong>GitHub:</strong> github.com/mohithmolleti</p>
+        <p><strong>LinkedIn:</strong> https://www.linkedin.com/in/mohithkumar-molleti-682219329?utm_source=share_via&utm_content=profile&utm_medium=member_android</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 M. Mohith Kumar | Portfolio
+</footer>
+
+</body>
+</html>
